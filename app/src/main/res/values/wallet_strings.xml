@@ -1,0 +1,39 @@
+<resources>
+    <string name="wallet_heading">AI Wallet</string>
+    <string name="wallet_demo">Demo Mode</string>
+    <string name="wallet_default">Account for new sites</string>
+    <string name="wallet_manage">Manage</string>
+    <string name="wallet_add">Add</string>
+    <string name="wallet_add_account">Add a demo account</string>
+    <string name="wallet_manage_accounts">Manage accounts</string>
+    <string name="wallet_connected">%1$s demo connected</string>
+    <string name="wallet_connected_body">Preview only. No real account is linked.</string>
+    <string name="wallet_disconnected">No demo accounts</string>
+    <string name="wallet_disconnected_body">Choose an AI provider to preview a connection.</string>
+    <string name="wallet_sites">Approved websites</string>
+    <string name="wallet_edit_sites">Choose sample sites</string>
+    <plurals name="wallet_site_count">
+        <item quantity="one">%d site</item>
+        <item quantity="other">%d sites</item>
+    </plurals>
+    <string name="wallet_sites_empty">No sites approved. Tap here to choose sample sites.</string>
+    <string name="wallet_sites_no_account">Add a demo account to preview website access.</string>
+    <string name="wallet_backup">Recovery &amp; backup</string>
+    <string name="wallet_backup_body">Demo accounts stay in memory only. No backup or recovery phrase is needed.</string>
+    <string name="wallet_choose">Choose an AI provider</string>
+    <string name="wallet_choose_body">Preview one account per provider. No sign-in is required.</string>
+    <string name="wallet_manage_body">Select a default account or remove a demo and its site approvals.</string>
+    <string name="wallet_sites_body">Choose sample sites for %1$s. No data is shared and no website gets access.</string>
+    <string name="wallet_selected">Selected</string>
+    <string name="wallet_switch">Switch</string>
+    <string name="wallet_remove_label">Remove %1$s demo account</string>
+    <string name="wallet_remove_heading">Remove %1$s demo?</string>
+    <string name="wallet_remove_message">This clears the demo and its sample site approvals. Your real account is unaffected.</string>
+    <string name="wallet_remove">Remove</string>
+    <string name="wallet_cancel">Cancel</string>
+    <string name="wallet_done">Done</string>
+    <string name="wallet_loading">Loading demo accounts…</string>
+    <string name="wallet_error">Demo wallet unavailable</string>
+    <string name="wallet_error_body">The wallet couldn’t update. Reload to see its latest state.</string>
+    <string name="wallet_retry">Reload wallet</string>
+</resources>

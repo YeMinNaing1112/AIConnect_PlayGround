@@ -1,0 +1,37 @@
+<resources>
+    <string name="agents_brand">TensorPass</string>
+    <string name="agents_profile">Preview profile</string>
+    <string name="agents_profile_info">Your agents and conversations stay on this device. No sign-in is required. Don’t enter passwords or API keys.</string>
+    <string name="agents_provider">Choose a demo provider</string>
+    <string name="agents_wallet">Open AI Wallet</string>
+    <string name="agents_disconnected">Wallet disconnected</string>
+    <string name="agents_wallet_error">Wallet unavailable</string>
+    <string name="agents_offline">Local only</string>
+    <string name="agents_provider_tag">%1$s demo</string>
+    <string name="agents_first">Create your first agent</string>
+    <string name="agents_templates">Try a template</string>
+    <string name="agents_hint">What should a new agent do?</string>
+    <string name="agents_create">Create agent</string>
+    <string name="agents_dinners">Plan the dinners of my week</string>
+    <string name="agents_contracts">Explain my contracts</string>
+    <string name="agents_hebrew">Practice Hebrew ten minutes a day</string>
+    <string name="agents_options">Options for %1$s</string>
+    <string name="agents_rename">Rename agent</string>
+    <string name="agents_name">Agent name</string>
+    <string name="agents_save">Save</string>
+    <string name="agents_delete">Delete agent</string>
+    <string name="agents_delete_title">Delete “%1$s”?</string>
+    <string name="agents_delete_detail">The agent and its conversation will be permanently deleted from this device.</string>
+    <string name="agents_cancel">Cancel</string>
+    <string name="agents_back">Back to Agents</string>
+    <string name="agents_loading">Loading local data…</string>
+    <string name="agents_load_error">Couldn’t load local data.</string>
+    <string name="agents_save_error">Couldn’t save changes. Please try again.</string>
+    <string name="agents_retry">Retry</string>
+    <string name="agents_missing">This agent is no longer available.</string>
+    <string name="chat_preview">AI replies are unavailable in preview mode. Messages are saved on this device.</string>
+    <string name="chat_start">No messages yet</string>
+    <string name="chat_hint">Write a message…</string>
+    <string name="chat_send">Save message locally</string>
+    <string name="chat_empty_preview">Start a local conversation</string>
+</resources>

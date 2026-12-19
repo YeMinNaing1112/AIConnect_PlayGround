@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.iml
+*.jks
+*.keystore
+
+# Web companion
+/companion/node_modules/
+/companion/dist/
+/companion/.env*
+/companion/*.pem
+/companion/*.key

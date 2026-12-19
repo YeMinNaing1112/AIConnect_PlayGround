@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src __SOCKETS__; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>AI Connect · Playground</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <svg viewBox="0 0 40 40" width="38" height="38" fill="none" stroke-width="5" stroke-linecap="round" aria-hidden="true">
+        <path stroke="#54d3ff" d="M11 24a8 8 0 0 1 0-12l6-6a8 8 0 0 1 12 11l-4 4"/>
+        <path stroke="#92f6d2" d="M29 16a8 8 0 0 1 0 12l-6 6a8 8 0 0 1-12-11l4-4"/>
+      </svg>
+      <strong>Playground</strong><span>SDK __VERSION__</span>
+    </header>
+    <h1>AI Connect</h1>
+    <p class="intro">Ask a question through your own AI Wallet.</p>
+    <section id="wallet" aria-labelledby="status">
+      <div class="line">
+        <h2 id="status" role="status">Looking for AI Wallet…</h2>
+        <button id="disconnect" class="quiet" hidden>Disconnect</button>
+      </div>
+      <p id="detail">JavaScript and a supported browser are required.</p>
+      <div class="actions">
+        <button id="connect" hidden>Connect wallet</button>
+        <button id="handover" hidden>Use TensorPass</button>
+        <a id="install" target="_blank" rel="noopener noreferrer" hidden>Get AI Wallet ↗</a>
+        <button id="reload" class="quiet" hidden>Check again</button>
+      </div>
+    </section>
+    <form id="ask" autocomplete="off">
+      <label for="prompt">Your question</label>
+      <textarea id="prompt" rows="3" maxlength="8000" placeholder="What would you like to ask?" spellcheck="false" disabled></textarea>
+      <div class="line">
+        <span id="scope">Only this question is sent.</span>
+        <button id="stop" class="quiet" type="button" hidden>Stop</button>
+        <button id="send" type="submit" disabled>Send <span aria-hidden="true">↑</span></button>
+      </div>
+    </form>
+    <p role="alert" id="error" hidden></p>
+    <section id="result" aria-labelledby="response-title" hidden>
+      <div class="line">
+        <h2 id="response-title" role="status">Response</h2>
+        <button id="clear" class="quiet">Clear</button>
+      </div>
+      <p id="answer" dir="auto"></p>
+    </section>
+    <footer>Unofficial web demo · Separate from Android preview accounts and chats. Keep passwords, API keys and recovery phrases out of messages.</footer>
+  </main>
+</body>
+</html>

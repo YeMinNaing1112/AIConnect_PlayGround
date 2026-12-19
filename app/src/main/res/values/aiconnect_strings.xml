@@ -1,0 +1,9 @@
+<resources>
+    <string name="aiconnect_entry">AI Connect demo</string>
+    <string name="aiconnect_detail">Open in Chrome to connect through the official TensorPass app and approve this site. Choose “Stay in Chrome” in TensorPass if offered. This app’s WebView cannot connect to that wallet.</string>
+    <string name="aiconnect_separate">Native demo accounts and saved conversations remain separate. Opening the page sends no saved messages. Send a question explicitly on the web page.</string>
+    <string name="aiconnect_unconfigured">The HTTPS demo address is not configured. This build keeps the companion app local. See the project README for setup.</string>
+    <string name="aiconnect_chrome">Open in Chrome</string>
+    <string name="aiconnect_webview">View page in Browser</string>
+    <string name="aiconnect_launch_failed">Chrome could not open. Install or enable Chrome and try again.</string>
+</resources>

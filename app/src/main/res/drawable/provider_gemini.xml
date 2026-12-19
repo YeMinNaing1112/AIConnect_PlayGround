@@ -1,0 +1,7 @@
+<!-- Simplified from LobeHub Icons, MIT. See assets/lobehub-icons-license.txt. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="240" android:viewportHeight="240">
+    <path android:fillColor="#000000" android:fillType="evenOdd"
+        android:pathData="M206 108C190 101 174 91 162 78C144 61 131 38 125 14C124 12 122 10 120 10C118 10 116 12 115 14C109 38 96 60 78 78C66 91 50 101 34 108C27 111 21 113 14 115C12 116 10 118 10 120C10 122 12 124 14 125C21 127 27 129 34 132C50 139 66 149 78 162C96 179 109 202 115 226C116 228 118 230 120 230C122 230 124 228 125 226C127 219 129 213 132 206C139 190 149 174 162 162C180 144 202 131 226 125C228 124 230 122 230 120C230 118 228 116 226 115C219 113 213 111 206 108V108Z" />
+</vector>

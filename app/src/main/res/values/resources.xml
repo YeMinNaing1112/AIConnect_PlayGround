@@ -1,0 +1,27 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0C1017</item>
+    </style>
+    <string name="app_name">TensorPass Preview</string>
+    <string name="notice">Unofficial preview · AI replies unavailable</string>
+    <string name="dismiss">Got it</string>
+    <string name="agents">Agents</string>
+    <string name="browser">Browser</string>
+    <string name="wallet">Wallet</string>
+
+    <string name="browser_back">Previous page</string>
+    <string name="browser_forward">Next page</string>
+    <string name="browser_reload">Reload page</string>
+    <string name="browser_stop">Stop loading</string>
+    <string name="browser_secure">HTTPS connection</string>
+    <string name="browser_edit">Search or enter a URL</string>
+    <string name="browser_go">Go</string>
+    <string name="browser_cancel">Cancel editing</string>
+    <string name="browser_invalid">Enter a valid web address or search term.</string>
+    <string name="browser_link_blocked">Only HTTPS links can open in this browser.</string>
+    <string name="browser_failed">Couldn’t open this page</string>
+    <string name="browser_offline">Check the address and your internet connection, then try again.</string>
+    <string name="browser_certificate">The secure connection failed. Check the site address and your device’s date and time.</string>
+    <string name="browser_http">The website returned HTTP error %1$d.</string>
+    <string name="browser_retry">Retry</string>
+</resources>
